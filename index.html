@@ -1,177 +1,137 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="zh-CN" id="page-top">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="Academic Webpage" />
-    <meta name="author" content="senli1073" />
-    <title id="title"></title>
-
-    <!-- Icon -->
-    <link rel="icon" type="image/x-icon" href="static/assets/favicon.ico" />
-
-    <!-- Bootstrap icons-->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
-
-    <!-- Google fonts-->
-    <link rel="preconnect" href="https://fonts.gstatic.com" />
-    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,600;1,600&amp;display=swap"
-        rel="stylesheet" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,500;0,600;0,700;1,300;1,500;1,600;1,700&amp;display=swap"
-        rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;1,400&amp;display=swap"
-        rel="stylesheet" />
-
-    <!-- Core theme CSS (includes Bootstrap)-->
-    <link type="text/css" href="static/css/styles.css" rel="stylesheet" />
-    <link type="text/css" href="static/css/main.css" rel="stylesheet" />
-
-    <!-- Bootstrap core JS-->
-    <script type="text/javascript" src="static/js/bootstrap.bundle.min.js"></script>
-
-    <!-- For Compatability -->
-    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-    
-    <!-- Markdown -->
-    <script type="text/javascript" src="static/js/marked.min.js"></script>
-
-    <!-- Mathematics -->
-    <script>
-        // See https://docs.mathjax.org/en/latest/index.html for more details.
-        MathJax = {
-            tex: {
-                packages: {},              // extensions to use
-                inlineMath: [              // start/end delimiter pairs for in-line math
-                    ['$', '$'],
-                    ['\\(', '\\)']
-                ],
-                displayMath: [             // start/end delimiter pairs for display math
-                    ['$$', '$$'],
-                    ['\\[', '\\]']
-                ],
-                processEscapes: false,      // use \$ to produce a literal dollar sign
-                processEnvironments: true, // process \begin{xxx}...\end{xxx} outside math mode
-                processRefs: true,         // process \ref{...} outside of math mode
-                digits: /^(?:[0-9]+(?:\{,\}[0-9]{3})*(?:\.[0-9]*)?|\.[0-9]+)/,    // pattern for recognizing numbers
-                tags: 'all',              // or 'ams' or 'all'
-                tagSide: 'right',          // side for \tag macros
-                tagIndent: '0.8em',        // amount to indent tags
-                useLabelIds: true,         // use label name rather than tag for ids
-                maxMacros: 10000,          // maximum number of macro substitutions per expression
-                maxBuffer: 5 * 1024,       // maximum size for the internal TeX string (5K)
-                // baseURL:                   // URL for use with links to tags (when there is a <base> tag in effect)
-                // (document.getElementsByTagName('base').length === 0) ? '' : String(document.location).replace(/#.*$/, ''),
-                formatError:               // function called when TeX syntax errors occur
-                    (jax, err) => jax.formatError(err)
-            }
-        };
-    </script>
-    <script type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
-    <script type="text/javascript" id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-    
-    <!-- Core JS-->
-    <script type="text/javascript" src="static/js/scripts.js"></script>
-    <script type="text/javascript" src="static/js/js-yaml.min.js"></script>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071321">
+  <meta property="og:title" content="林振宇 · Zhenyu Lin | Urban Economics">
+  <meta property="og:description" content="上海财经大学 · Shanghai University of Finance and Economics">
+  <meta property="og:image" content="https://austinlin0501.github.io/homepage/static/assets/img/shanghai.webp">
+  <meta property="og:url" content="https://austinlin0501.github.io/homepage/">
+  <meta name="description" content="林振宇 Zhenyu Lin · 上海财经大学。城市经济学、发展经济学与量化经济史。Research, publications and CV.">
+  <title>林振宇 · Zhenyu Lin | Urban Economics</title>
+  <link rel="icon" href="static/assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="static/assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="static/css/main.css?v=2">
+  <script defer src="static/js/marked.min.js"></script>
+  <script defer src="static/js/js-yaml.min.js"></script>
+  <script defer src="static/js/scripts.js?v=2"></script>
 </head>
-
-<body id="page-top">
-    <!-- Navigation-->
-    <nav class="header navbar navbar-expand-lg navbar-light fixed-top shadow-sm" id="mainNav">
-        <div class="container px-5">
-            <a id="page-top-title" class="navbar-brand fw-bold" href="#page-top"></a>
-            <!-- <a href="#page-top"><img src="static/assets/img/CUMT_LOGO.svg" style="width: 11rem;"></a> -->
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
-                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                MENU
-                <i class="bi-list"></i>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ms-auto me-4 my-3 my-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link me-lg-3" href="#page-top">HOME</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link me-lg-3" href="#publications">PUBLICATIONS</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link me-lg-3" href="#awards">AWARDS</a>
-                    </li>
-
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Top Section -->
-    <section class="top-section" style="background-image: url('static/assets/img/background.jpeg');">
-        <div class="top-section-content">
-            <div class="container px-5">
-                <h2 id="top-section-bg-text" class="text-white display-3 lh-1 font-alt"></h2>
-            </div>
-        </div>
-    </section>
-    <!-- Top Section -->
-
-    <!-- Photo -->
-    <div class="container px-5">
-        <div id="avatar">
-            <img class="shadow" src="static/assets/img/photo.png">
-        </div>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12h18"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7z M14 2v6h5 M9 12h6 M9 16h6"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v13h1"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  </svg>
+  <a href="#home" class="skip" data-en="Skip to content">跳到正文</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="#page-top">
+        <img width="42" height="42" src="static/assets/mark.svg" alt="">
+        <span data-name>Zhenyu Lin</span>
+      </a>
+      <nav id="menu" aria-label="Main">
+        <a href="#home" aria-current="location" data-en="Home">首页</a>
+        <a href="#about" data-en="About">关于我</a>
+        <a href="#publications" data-en="Research">研究成果</a>
+        <a href="#awards" data-en="Awards">荣誉奖项</a>
+        <a class="menu-contact" href="#contact" data-en="Contact">联系我</a>
+      </nav>
+      <div class="tools">
+        <button class="language" type="button" aria-label="Switch to English"><svg aria-hidden="true"><use href="#globe"/></svg><span>EN</span></button>
+        <a class="contact" href="#contact"><svg aria-hidden="true"><use href="#mail"/></svg><span data-en="Contact">联系我</span></a>
+        <button class="toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
+      </div>
     </div>
-    <!-- Photo -->
-    
-    <!-- Home -->
-    <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="home">
-        <div class="container px-5">
-            <header>
-                <h2 id="home-subtitle"> </h2>
-                <!-- <span class="bi bi-list"></span> -->
-            </header>
-            <div class="main-body" id="home-md"></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="name">
+      <div class="scene" aria-hidden="true">
+        <img src="static/assets/img/shanghai.webp" width="1881" height="836" alt="" fetchpriority="high">
+        <svg class="orbits" viewBox="0 0 1881 836">
+          <path pathLength="1" d="M815 365C820 170 1085 48 1420 -12"/>
+          <path pathLength="1" d="M1014 329C995 118 1372 -16 1888 95"/>
+        </svg>
+        <div class="lights"></div>
+      </div>
+      <div class="wrap intro">
+        <p class="eyebrow" lang="en">Urban Economics</p>
+        <h1 id="name" lang="en" data-name>Zhenyu Lin</h1>
+        <div class="identity">
+          <span class="hanzi" lang="zh-CN">林振宇</span>
+          <span data-en="Shanghai University of Finance and Economics">上海财经大学</span>
         </div>
+        <p class="lead" data-en="I study how history and institutions shape the spatial structure of Chinese cities.">我研究历史与制度如何塑造中国城市的空间结构。</p>
+        <div class="actions">
+          <a class="primary" href="#publications"><span data-en="Research">研究成果</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="secondary" data-cv href="CV.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#file"/></svg><span data-en="CV (Chinese)">中文简历</span><svg aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+      </div>
+      <div class="wrap scene-controls">
+        <a class="scroll" href="#about"><span></span><span data-en="Scroll down">向下滚动</span></a>
+        <div class="place" lang="en"><svg aria-hidden="true"><use href="#pin"/></svg>Shanghai, China</div>
+        <button class="motion" type="button" aria-label="暂停动效" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M8 5v14m8-14v14"/><path class="play" d="M7 4v16l12-8Z"/></svg>
+        </button>
+      </div>
     </section>
-    <!-- Home -->
 
-    <!-- Publications -->
-    <section class="bg-gradient-primary-to-secondary-gray mt5 md5" id="publications">
-        <div class="container px-5">
-            <header>
-                <h2 id="publications-subtitle"><i class="bi bi-file-text-fill"></i>&nbsp;PUBLICATIONS</h2>
-            </header>
-            <div class="main-body" id="publications-md"></div>
-
-        </div>
+    <section class="wrap about section" id="about" aria-labelledby="about-heading">
+      <figure><div class="portrait"><img src="static/assets/img/photo.png" width="683" height="1024" alt="林振宇 Zhenyu Lin"></div></figure>
+      <div>
+        <p class="eyebrow" lang="en">About me</p>
+        <h2 id="about-heading" data-en="Biography">关于我</h2>
+        <div class="prose" id="home-md" aria-busy="true"></div>
+      </div>
     </section>
-    <!-- Publications  -->
 
-    <!-- Awards -->
-    <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="awards">
-        <div class="container px-5">
-            <header>
-                <h2 id="awards-subtitle"><i class="bi bi-award-fill"></i>AWARDS </h2>
-            </header>
-            <div class="main-body" id="awards-md"></div>
-
+    <section class="research section" id="publications" aria-labelledby="research-heading">
+      <div class="wrap">
+        <p class="eyebrow" lang="en">Research</p>
+        <div class="section-top">
+          <h2 id="research-heading" data-en="Papers">研究成果</h2>
+          <div class="filters" role="group" aria-label="Publication status" hidden>
+            <button data-filter="all" aria-pressed="true" data-en="All">全部</button>
+            <button data-filter="published" aria-pressed="false" data-en="Published">已发表</button>
+            <button data-filter="submitted" aria-pressed="false" data-en="Submitted">投稿中</button>
+            <button data-filter="working" aria-pressed="false" data-en="Working papers">工作论文</button>
+            <button data-filter="progress" aria-pressed="false" data-en="In progress">进行中</button>
+          </div>
         </div>
+        <div id="publications-md" aria-busy="true"></div>
+      </div>
     </section>
-    <!-- Awards -->
 
+    <section class="wrap section awards" id="awards" aria-labelledby="awards-heading">
+      <div>
+        <p class="eyebrow" lang="en">Honors</p>
+        <h2 id="awards-heading" data-en="Awards">荣誉奖项</h2>
+      </div>
+      <div id="awards-md" aria-busy="true"></div>
+    </section>
+    <noscript><p class="wrap">请启用 JavaScript 浏览完整内容。 <a href="CV.pdf">中文简历 · CV</a></p></noscript>
+  </main>
 
-    <!-- Footer-->
-    <footer class="bg-bottom text-center py-5">
-        <div class="container px-5">
-            <div class="text-white-50 small">
-                <div id="copyright-text" class="mb-2"></div>
-                <a id="github-link" href="https://github.com/senli1073">Github</a>
-                <span class="mx-1">&middot;</span>
-                <a id="license-link" href="https://github.com/senli1073/senli1073.github.io/blob/main/LICENSE">License</a>
-            </div>
-        </div>
-    </footer>
-
+  <footer id="contact">
+    <div class="wrap">
+      <p class="eyebrow" data-en="Contact">联系我</p>
+      <div class="email">
+        <a data-email href="mailto:ecozhenyulin@gmail.com">ecozhenyulin@gmail.com</a>
+        <button class="copy" type="button" aria-label="复制邮箱" hidden><svg aria-hidden="true"><use href="#copy"/></svg></button>
+        <span class="confirmation" role="status"></span>
+      </div>
+      <div class="credits">
+        <small id="copyright-text"></small>
+        <a href="https://github.com/AustinLin0501">GitHub</a>
+        <a href="https://github.com/AustinLin0501/homepage/blob/main/LICENSE">License</a>
+        <a class="back" href="#page-top"><span data-en="Back to top">返回顶部</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
 </body>
-
 </html>

@@ -1,0 +1,4 @@
+- <time>2025</time> **Best Student Paper Award** <br>12th International Symposium on Regional, Urban and Spatial Economics in China
+- <time>2024</time> First Prize, Outstanding Report, Thousand Villages Survey, Shanghai University of Finance and Economics
+- <time>2023</time> Outstanding Student, Shanghai University of Finance and Economics
+- <time>2022–2025</time> Second-Class Graduate Academic Scholarship, Shanghai University of Finance and Economics
