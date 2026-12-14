@@ -18,16 +18,15 @@
   **Lin, Z.**, Liu, Y., & Yang, H. (2026).<br>
   *Journal of Economic Geography*, Submitted · Working paper
 
-  
 - Two Tales in One City: Land Market Institutions and Urban Spatial Structure in Shanghai, China (1845–2024)<br>
   **Lin, Z.**, Liu, X., Wang, Z. & Yang, H. (2026).<br>
   *Regional Science and Urban Economics*, Submitted · Working paper
-
-#### Working Paper
-
+  
 - Rising Tides Lift All Boats: The Impact of the Three Gorges Project Construction on Human Capital<br>
   Li, R., **Lin, Z.**, & Yang, H. (2026).<br>
-  Working paper
+  *Review of Development Economics*, Submitted · Working paper
+
+#### Working Paper
 
 - Hidden Corners: The Legacy of Historical Underground Water Pipeline Expansion in Qingdao<br>
   **Lin, Z.**, & Yang, H. (2026).<br>
