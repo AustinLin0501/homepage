@@ -16,13 +16,14 @@
 
 - Breaking through the Wall Barrier: Modernization Time and Geometric Changes in Chinese Cities<br>
   **Lin, Z.**, Liu, Y., & Yang, H. (2026).<br>
-  *Journal of Urban Economics*, Submitted · Working paper
+  *Journal of Economic Geography*, Submitted · Working paper
 
-#### Working Paper
-
+  
 - Two Tales in One City: Land Market Institutions and Urban Spatial Structure in Shanghai, China (1845–2024)<br>
   **Lin, Z.**, Liu, X., Wang, Z. & Yang, H. (2026).<br>
-  Working paper
+  *Regional Science and Urban Economics*, Submitted · Working paper
+
+#### Working Paper
 
 - Rising Tides Lift All Boats: The Impact of the Three Gorges Project Construction on Human Capital<br>
   Li, R., **Lin, Z.**, & Yang, H. (2026).<br>
