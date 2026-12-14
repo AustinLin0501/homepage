@@ -1,3 +1,4 @@
+- <time>2026</time> 北大-林肯中心学位论文奖学金
 - <time>2025</time> **Best Student Paper Award** <br>第十二届中国区域、城市与空间经济学国际研讨会
 - <time>2024</time> 上海财经大学千村调查优秀调研报告一等奖
 - <time>2023</time> 上海财经大学校级优秀学生
